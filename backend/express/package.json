@@ -7,8 +7,8 @@
     "node": ">=22.9"
   },
   "scripts": {
-    "dev": "node init && node --env-file-if-exists=.env --watch server.js",
-    "start": "node init && node --env-file-if-exists=.env server.js",
+    "dev": "node --env-file-if-exists=.env --watch server.js",
+    "start": "node --env-file-if-exists=.env server.js",
     "test": "node --test",
     "create-admin": "node --env-file-if-exists=.env scripts/create-admin.js"
   },
